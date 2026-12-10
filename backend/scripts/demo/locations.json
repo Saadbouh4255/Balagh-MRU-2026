@@ -1,0 +1,14 @@
+[
+  {"name":"Tevragh Zeina","city":"Nouakchott","lat":18.1111443,"lng":-16.0038402,"osm":"node/4477062524"},
+  {"name":"Ksar","city":"Nouakchott","lat":18.1049033,"lng":-15.9644337,"osm":"node/4514023457"},
+  {"name":"Sebkha","city":"Nouakchott","lat":18.0711667,"lng":-16.0026068,"osm":"node/4507040705"},
+  {"name":"El Mina","city":"Nouakchott","lat":18.0218445,"lng":-16.0094419,"osm":"relation/16510630"},
+  {"name":"Arafat","city":"Nouakchott","lat":18.0459512,"lng":-15.9632837,"osm":"node/4506712358"},
+  {"name":"Riyadh","city":"Nouakchott","lat":18.0107143,"lng":-15.955326,"osm":"node/4513703315"},
+  {"name":"Dar Naim","city":"Nouakchott","lat":18.1013451,"lng":-15.927625,"osm":"node/8598582933"},
+  {"name":"Toujounine","city":"Nouakchott","lat":18.0724322,"lng":-15.9099003,"osm":"node/4506643278"},
+  {"name":"Teyarett","city":"Nouakchott","lat":18.1591445,"lng":-15.9271893,"osm":"relation/16510634"},
+  {"name":"Nouadhibou","city":"Nouadhibou","lat":20.9127045,"lng":-17.0503094,"osm":"way/251320379"},
+  {"name":"Rosso","city":"Rosso","lat":16.5132493,"lng":-15.8099665,"osm":"node/277741100"},
+  {"name":"Kaédi","city":"Kaédi","lat":16.1523684,"lng":-13.5039868,"osm":"node/277741361"}
+]

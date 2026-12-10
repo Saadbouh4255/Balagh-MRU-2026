@@ -1,0 +1,600 @@
+{
+  "topics": {
+    "roads": {
+      "description_ar": "يؤثر تضرر سطح الطريق على حركة المركبات والمشاة، خصوصاً في أوقات الازدحام. تتطلب الحالة معاينة لتحديد الإصلاح المناسب.",
+      "description_fr": "Une chaussée dégradée peut gêner les véhicules et les piétons, notamment aux heures de pointe. Une inspection permettrait de déterminer les réparations nécessaires.",
+      "seed_description_ar": "[بلاغ توضيحي غير موثق] تظهر مشكلة في سطح الطريق تؤثر على حركة المركبات والمشاة، خصوصاً عند ازدحام المرور. يهدف هذا المثال إلى توضيح كيفية متابعة بلاغات صيانة الطرق. الصور تمثيلية وليست من الموقع المذكور.",
+      "seed_description_fr": "[Signalement fictif non vérifié] Une dégradation visible de la chaussée complique les déplacements et peut présenter un risque pour les passants. Cet exemple illustre le suivi des réparations de voirie. La photographie illustre le thème et ne représente pas ce lieu."
+    },
+    "waste": {
+      "description_ar": "يستدعي تراكم المخلفات في المنطقة السكنية جمع النفايات ومتابعة النظافة بشكل دوري.",
+      "description_fr": "L’accumulation de déchets dans une zone habitée nécessiterait une collecte et un suivi régulier de la propreté.",
+      "seed_description_ar": "[بلاغ توضيحي غير موثق] تراكمت مخلفات في منطقة سكنية، ما يستدعي التنظيف والمتابعة الدورية للحفاظ على صحة السكان ونظافة الحي. هذا بلاغ توضيحي لا يصف حادثة مؤكدة. الصور تمثيلية وليست من الموقع المذكور.",
+      "seed_description_fr": "[Signalement fictif non vérifié] Des déchets dans une zone habitée nécessiteraient une collecte et un suivi réguliers pour préserver la propreté du quartier. Ce signalement est fictif. La photographie illustre le thème et ne représente pas ce lieu."
+    },
+    "leaks": {
+      "description_ar": "قد يؤدي تسرب المياه إلى هدرها وإتلاف سطح الطريق. يلزم فحص الشبكة لمعرفة مصدر التسرب.",
+      "description_fr": "Une fuite d’eau pourrait provoquer des pertes et endommager la chaussée. Un contrôle du réseau permettrait d’en identifier la source.",
+      "seed_description_ar": "[بلاغ توضيحي غير موثق] تظهر آثار تسرب مياه محتمل قد يؤدي إلى هدر المياه وإتلاف الطريق، ولذلك يحتاج إلى فحص تقني. هذه بيانات عرض وليست تأكيداً لواقعة فعلية. الصور تمثيلية وليست من الموقع المذكور.",
+      "seed_description_fr": "[Signalement fictif non vérifié] Une fuite présumée pourrait entraîner une perte d’eau et une détérioration de la route ; un examen technique serait nécessaire. Données fictives. La photographie illustre le thème et ne représente pas ce lieu."
+    },
+    "supply": {
+      "description_ar": "يتطلب ضعف التزويد بالمياه أو انقطاعه متابعة مدة المشكلة ونطاق المنازل المتأثرة.",
+      "description_fr": "Une baisse de pression ou une coupure d’eau demanderait un suivi de sa durée et des foyers concernés.",
+      "seed_description_ar": "[بلاغ توضيحي غير موثق] تشير الحالة التوضيحية إلى ضعف أو انقطاع خدمة التزويد بالمياه في عدد من المنازل، مع الحاجة إلى متابعة مدة الانقطاع. ليست هذه شكوى حقيقية موثقة. الصور تمثيلية وليست من الموقع المذكور.",
+      "seed_description_fr": "[Signalement fictif non vérifié] Ce scénario fictif décrit une baisse de pression ou une interruption de l’approvisionnement touchant plusieurs foyers. Aucune panne réelle n’est confirmée. La photographie illustre le thème et ne représente pas ce lieu."
+    },
+    "lighting": {
+      "description_ar": "يؤثر ضعف الإنارة العمومية على استخدام الطريق ليلاً. تحتاج المصابيح المعطلة إلى فحص وصيانة.",
+      "description_fr": "Un éclairage public insuffisant peut compliquer les déplacements nocturnes. Les lampadaires concernés nécessiteraient une vérification.",
+      "seed_description_ar": "[بلاغ توضيحي غير موثق] تتناول الحالة التوضيحية ضعف الإضاءة في منطقة سكنية وأثره على راحة مستخدمي الطريق ليلاً. الصورة المصاحبة توضيحية من مكان آخر. الصور تمثيلية وليست من الموقع المذكور.",
+      "seed_description_fr": "[Signalement fictif non vérifié] Ce scénario de démonstration concerne un éclairage insuffisant dans une zone habitée, avec des conséquences possibles pour les déplacements nocturnes. La photographie illustre le thème et ne représente pas ce lieu."
+    },
+    "drainage": {
+      "description_ar": "قد يعيق انسداد قنوات التصريف مرور المشاة والمركبات بعد الأمطار. تستدعي الحالة فحص المصرف وتنظيفه.",
+      "description_fr": "Un caniveau obstrué peut gêner la circulation après la pluie. Un contrôle et un nettoyage du réseau seraient utiles.",
+      "seed_description_ar": "[بلاغ توضيحي غير موثق] يتناول هذا المثال تجمع مياه الأمطار أو انسداد قنوات التصريف وما قد ينتج عنه من صعوبة في التنقل. الإحداثيات إن وجدت تقريبية للحي فقط. الصور تمثيلية وليست من الموقع المذكور.",
+      "seed_description_fr": "[Signalement fictif non vérifié] Cet exemple évoque une accumulation d’eau de pluie ou un drain bouché pouvant gêner la circulation. Les coordonnées indiquent uniquement le centre approximatif du quartier. La photographie illustre le thème et ne représente pas ce lieu."
+    },
+    "sidewalks": {
+      "description_ar": "يصعب تلف الرصيف مرور المشاة، ولا سيما الأشخاص ذوي الإعاقة. يلزم تقييم الموضع وتحديد الإصلاح المناسب.",
+      "description_fr": "Un trottoir endommagé peut gêner les piétons, notamment les personnes à mobilité réduite. Le passage nécessiterait une évaluation.",
+      "seed_description_ar": "[بلاغ توضيحي غير موثق] توضح الحالة آثار تلف رصيف على سهولة مرور المشاة، ولا سيما الأطفال والأشخاص ذوي الإعاقة. هذه واقعة افتراضية للعرض فقط. الصور تمثيلية وليست من الموقع المذكور.",
+      "seed_description_fr": "[Signalement fictif non vérifié] Un trottoir abîmé pourrait gêner les piétons, notamment les personnes à mobilité réduite. Ce cas est un exemple fictif. La photographie illustre le thème et ne représente pas ce lieu."
+    },
+    "infrastructure": {
+      "description_ar": "يتطلب تلف تجهيزات الحي أو المرافق العامة معاينة لتحديد أعمال الصيانة المناسبة.",
+      "description_fr": "La dégradation d’un équipement de quartier ou d’un espace collectif nécessiterait une inspection avant toute intervention.",
+      "seed_description_ar": "[بلاغ توضيحي غير موثق] يصور هذا المثال الحاجة المحتملة إلى صيانة أحد مرافق الحي العامة من دون الإشارة إلى جهة رسمية بعينها. الصورة توضيحية ولا توثق هذا المكان. الصور تمثيلية وليست من الموقع المذكور.",
+      "seed_description_fr": "[Signalement fictif non vérifié] Cet exemple illustre un besoin potentiel d’entretien d’un équipement collectif sans impliquer d’autorité particulière. La photo est illustrative. La photographie illustre le thème et ne représente pas ce lieu."
+    },
+    "other": {
+      "description_ar": "تحتاج هذه المشكلة الخدمية إلى معلومات إضافية ومتابعة لتحديد الجهة المعنية والإجراء المناسب.",
+      "description_fr": "Ce problème de quartier demanderait des informations complémentaires et un suivi pour déterminer les mesures appropriées.",
+      "seed_description_ar": "[بلاغ توضيحي غير موثق] مثال افتراضي لمشكلة عامة تتطلب اهتمام المجتمع ومتابعة متدرجة. لا تمثل البيانات حادثة موثقة أو بلاغاً صادراً عن سكان فعليين. الصور تمثيلية وليست من الموقع المذكور.",
+      "seed_description_fr": "[Signalement fictif non vérifié] Exemple fictif d’un problème de quartier nécessitant un suivi communautaire. Il ne s’agit ni d’un incident vérifié ni d’un témoignage réel. La photographie illustre le thème et ne représente pas ce lieu."
+    }
+  },
+  "reports": {
+    "cc1d0c4f-eab9-584c-8a9f-802b7d4d9ef0": {
+      "topic": "roads",
+      "title_ar": "حفرة كبيرة في الطريق الرئيسي",
+      "title_fr": "Un nid-de-poule sur la voie principale",
+      "seed_location_ar": "Tevragh Zeina, Nouakchott — مركز الحي التقريبي (عرض)",
+      "seed_location_fr": "Tevragh Zeina, Nouakchott — centre approximatif (démo)",
+      "location_ar": "Tevragh Zeina, Nouakchott — مركز المنطقة التقريبي",
+      "location_fr": "Tevragh Zeina, Nouakchott — centre approximatif du secteur"
+    },
+    "7a3475de-342d-537c-bd6a-7e14d1191ac8": {
+      "topic": "waste",
+      "title_ar": "تراكم النفايات قرب المنازل",
+      "title_fr": "Accumulation de déchets près des habitations",
+      "seed_location_ar": "Riyadh, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "Riyadh, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "Riyadh, Nouakchott — الموقع غير محدد",
+      "location_fr": "Riyadh, Nouakchott — emplacement non précisé"
+    },
+    "2bc939d2-309c-580d-8ede-55b1a2cfaceb": {
+      "topic": "leaks",
+      "title_ar": "تسرب مياه مستمر في الشارع",
+      "title_fr": "Fuite d’eau sur la voie publique",
+      "seed_location_ar": "Rosso, Rosso — موقع غير محدد (عرض)",
+      "seed_location_fr": "Rosso, Rosso — emplacement non précisé (démo)",
+      "location_ar": "Rosso, Rosso — الموقع غير محدد",
+      "location_fr": "Rosso, Rosso — emplacement non précisé"
+    },
+    "b2fea820-aaf5-5e46-b82d-f9a2744904eb": {
+      "topic": "supply",
+      "title_ar": "انقطاع المياه عن منازل الحي",
+      "title_fr": "Coupure d’eau dans plusieurs foyers",
+      "seed_location_ar": "El Mina, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "El Mina, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "El Mina, Nouakchott — الموقع غير محدد",
+      "location_fr": "El Mina, Nouakchott — emplacement non précisé"
+    },
+    "a83939e2-1d70-59d2-a33a-391c20a52bf4": {
+      "topic": "lighting",
+      "title_ar": "انقطاع الإنارة العمومية ليلاً",
+      "title_fr": "Éclairage public absent la nuit",
+      "seed_location_ar": "Teyarett, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "Teyarett, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "Teyarett, Nouakchott — الموقع غير محدد",
+      "location_fr": "Teyarett, Nouakchott — emplacement non précisé"
+    },
+    "9027c6ea-4453-5d7a-8648-5315bd84baab": {
+      "topic": "drainage",
+      "title_ar": "انسداد مجرى تصريف مياه الأمطار",
+      "title_fr": "Caniveau obstrué après la pluie",
+      "seed_location_ar": "Ksar, Nouakchott — مركز الحي التقريبي (عرض)",
+      "seed_location_fr": "Ksar, Nouakchott — centre approximatif (démo)",
+      "location_ar": "Ksar, Nouakchott — مركز المنطقة التقريبي",
+      "location_fr": "Ksar, Nouakchott — centre approximatif du secteur"
+    },
+    "8f512632-1e35-5054-a6f7-c8eab193dbea": {
+      "topic": "sidewalks",
+      "title_ar": "رصيف متضرر يصعب عبوره",
+      "title_fr": "Trottoir dégradé et difficile à emprunter",
+      "seed_location_ar": "Dar Naim, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "Dar Naim, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "Dar Naim, Nouakchott — الموقع غير محدد",
+      "location_fr": "Dar Naim, Nouakchott — emplacement non précisé"
+    },
+    "222715e4-8297-52fe-b5b1-ce9151929e49": {
+      "topic": "infrastructure",
+      "title_ar": "تدهور مرفق عام في المنطقة",
+      "title_fr": "Équipement public en mauvais état",
+      "seed_location_ar": "Kaédi, Kaédi — موقع غير محدد (عرض)",
+      "seed_location_fr": "Kaédi, Kaédi — emplacement non précisé (démo)",
+      "location_ar": "Kaédi, Kaédi — الموقع غير محدد",
+      "location_fr": "Kaédi, Kaédi — emplacement non précisé"
+    },
+    "14b3dbdf-ba34-53c3-804d-ac90b1ca8f35": {
+      "topic": "other",
+      "title_ar": "حاجة المنطقة إلى تحسين النظافة",
+      "title_fr": "Propreté du quartier à améliorer",
+      "seed_location_ar": "Arafat, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "Arafat, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "Arafat, Nouakchott — الموقع غير محدد",
+      "location_fr": "Arafat, Nouakchott — emplacement non précisé"
+    },
+    "c111f308-d3a8-51ee-a15e-09fd501bf794": {
+      "topic": "roads",
+      "title_ar": "تآكل طبقة الإسفلت بالقرب من الحي",
+      "title_fr": "Revêtement de chaussée dégradé",
+      "seed_location_ar": "Nouadhibou, Nouadhibou — موقع غير محدد (عرض)",
+      "seed_location_fr": "Nouadhibou, Nouadhibou — emplacement non précisé (démo)",
+      "location_ar": "Nouadhibou, Nouadhibou — الموقع غير محدد",
+      "location_fr": "Nouadhibou, Nouadhibou — emplacement non précisé"
+    },
+    "29da5f91-a003-5489-a368-63df2e19e91c": {
+      "topic": "waste",
+      "title_ar": "نقطة رمي عشوائي للنفايات",
+      "title_fr": "Dépôt sauvage dans le quartier",
+      "seed_location_ar": "Sebkha, Nouakchott — مركز الحي التقريبي (عرض)",
+      "seed_location_fr": "Sebkha, Nouakchott — centre approximatif (démo)",
+      "location_ar": "Sebkha, Nouakchott — مركز المنطقة التقريبي",
+      "location_fr": "Sebkha, Nouakchott — centre approximatif du secteur"
+    },
+    "2db95ad1-9011-5e10-9f96-bc542b8f2582": {
+      "topic": "leaks",
+      "title_ar": "أنبوب مياه متضرر قرب الطريق",
+      "title_fr": "Canalisation abîmée près de la route",
+      "seed_location_ar": "Toujounine, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "Toujounine, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "Toujounine, Nouakchott — الموقع غير محدد",
+      "location_fr": "Toujounine, Nouakchott — emplacement non précisé"
+    },
+    "9190961c-eadf-5645-8247-6324e18ce930": {
+      "topic": "supply",
+      "title_ar": "ضعف تدفق مياه الشرب",
+      "title_fr": "Faible pression du réseau d’eau",
+      "seed_location_ar": "Tevragh Zeina, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "Tevragh Zeina, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "Tevragh Zeina, Nouakchott — الموقع غير محدد",
+      "location_fr": "Tevragh Zeina, Nouakchott — emplacement non précisé"
+    },
+    "0224476c-033a-5787-b304-b29b4eeed99b": {
+      "topic": "lighting",
+      "title_ar": "عمود إنارة لا يعمل",
+      "title_fr": "Lampadaire hors service",
+      "seed_location_ar": "Riyadh, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "Riyadh, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "Riyadh, Nouakchott — الموقع غير محدد",
+      "location_fr": "Riyadh, Nouakchott — emplacement non précisé"
+    },
+    "6202c368-9072-5009-814f-f56035960828": {
+      "topic": "drainage",
+      "title_ar": "تجمع مياه الأمطار في الشارع",
+      "title_fr": "Accumulation d’eau sur la chaussée",
+      "seed_location_ar": "Rosso, Rosso — موقع غير محدد (عرض)",
+      "seed_location_fr": "Rosso, Rosso — emplacement non précisé (démo)",
+      "location_ar": "Rosso, Rosso — الموقع غير محدد",
+      "location_fr": "Rosso, Rosso — emplacement non précisé"
+    },
+    "f19ba462-f696-59d6-8e8f-bb7e5d8cb874": {
+      "topic": "sidewalks",
+      "title_ar": "بلاطات مكسورة على ممر المشاة",
+      "title_fr": "Dalles cassées sur le passage piéton",
+      "seed_location_ar": "El Mina, Nouakchott — مركز الحي التقريبي (عرض)",
+      "seed_location_fr": "El Mina, Nouakchott — centre approximatif (démo)",
+      "location_ar": "El Mina, Nouakchott — مركز المنطقة التقريبي",
+      "location_fr": "El Mina, Nouakchott — centre approximatif du secteur"
+    },
+    "bb841b3e-90d3-544d-ba49-81a318d4aaed": {
+      "topic": "infrastructure",
+      "title_ar": "جدار خارجي يحتاج إلى صيانة",
+      "title_fr": "Mur extérieur nécessitant un entretien",
+      "seed_location_ar": "Teyarett, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "Teyarett, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "Teyarett, Nouakchott — الموقع غير محدد",
+      "location_fr": "Teyarett, Nouakchott — emplacement non précisé"
+    },
+    "a47c36ca-21bc-58be-89ad-77aa5ff46ba8": {
+      "topic": "other",
+      "title_ar": "مخلفات تؤثر على استخدام الممر",
+      "title_fr": "Débris gênant le passage",
+      "seed_location_ar": "Ksar, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "Ksar, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "Ksar, Nouakchott — الموقع غير محدد",
+      "location_fr": "Ksar, Nouakchott — emplacement non précisé"
+    },
+    "4593d83f-8b11-58e0-9bb7-ea921450f407": {
+      "topic": "roads",
+      "title_ar": "طريق متضرر يعيق المرور",
+      "title_fr": "Une route abîmée gêne la circulation",
+      "seed_location_ar": "Dar Naim, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "Dar Naim, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "Dar Naim, Nouakchott — الموقع غير محدد",
+      "location_fr": "Dar Naim, Nouakchott — emplacement non précisé"
+    },
+    "29627e3e-1242-5005-b15e-14e9578caea1": {
+      "topic": "waste",
+      "title_ar": "حاويات ممتلئة منذ عدة أيام",
+      "title_fr": "Conteneurs non vidés depuis plusieurs jours",
+      "seed_location_ar": "Kaédi, Kaédi — موقع غير محدد (عرض)",
+      "seed_location_fr": "Kaédi, Kaédi — emplacement non précisé (démo)",
+      "location_ar": "Kaédi, Kaédi — الموقع غير محدد",
+      "location_fr": "Kaédi, Kaédi — emplacement non précisé"
+    },
+    "2fe0dd73-4577-5d0f-8ce3-5e1c462d0f0b": {
+      "topic": "leaks",
+      "title_ar": "تجمع مياه عند وصلة الشبكة",
+      "title_fr": "Eau stagnante autour d’une conduite",
+      "seed_location_ar": "Arafat, Nouakchott — مركز الحي التقريبي (عرض)",
+      "seed_location_fr": "Arafat, Nouakchott — centre approximatif (démo)",
+      "location_ar": "Arafat, Nouakchott — مركز المنطقة التقريبي",
+      "location_fr": "Arafat, Nouakchott — centre approximatif du secteur"
+    },
+    "f97ff9e2-c623-5d12-be1a-4bb9ceaf5158": {
+      "topic": "supply",
+      "title_ar": "تأخر عودة التزويد بالمياه",
+      "title_fr": "Retard dans le retour de l’eau",
+      "seed_location_ar": "Nouadhibou, Nouadhibou — موقع غير محدد (عرض)",
+      "seed_location_fr": "Nouadhibou, Nouadhibou — emplacement non précisé (démo)",
+      "location_ar": "Nouadhibou, Nouadhibou — الموقع غير محدد",
+      "location_fr": "Nouadhibou, Nouadhibou — emplacement non précisé"
+    },
+    "0a72b341-60dc-5aef-854f-1efc608abe10": {
+      "topic": "lighting",
+      "title_ar": "شارع مظلم يحتاج إلى صيانة المصابيح",
+      "title_fr": "Rue sombre nécessitant un entretien",
+      "seed_location_ar": "Sebkha, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "Sebkha, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "Sebkha, Nouakchott — الموقع غير محدد",
+      "location_fr": "Sebkha, Nouakchott — emplacement non précisé"
+    },
+    "e2171913-2485-5b95-bad5-7ff69f7eec0d": {
+      "topic": "drainage",
+      "title_ar": "مصرف مياه يحتاج إلى تنظيف",
+      "title_fr": "Évacuation des eaux à nettoyer",
+      "seed_location_ar": "Toujounine, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "Toujounine, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "Toujounine, Nouakchott — الموقع غير محدد",
+      "location_fr": "Toujounine, Nouakchott — emplacement non précisé"
+    },
+    "ab8e96e5-86a1-5ad2-ae39-710326ea8767": {
+      "topic": "sidewalks",
+      "title_ar": "حافة رصيف تشكل عائقاً",
+      "title_fr": "Bordure de trottoir endommagée",
+      "seed_location_ar": "Tevragh Zeina, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "Tevragh Zeina, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "Tevragh Zeina, Nouakchott — الموقع غير محدد",
+      "location_fr": "Tevragh Zeina, Nouakchott — emplacement non précisé"
+    },
+    "a2430ece-0ad3-5d7d-b427-e887aeb38b8d": {
+      "topic": "infrastructure",
+      "title_ar": "بوابة مرفق عمومي متضررة",
+      "title_fr": "Portail d’un équipement collectif abîmé",
+      "seed_location_ar": "Riyadh, Nouakchott — مركز الحي التقريبي (عرض)",
+      "seed_location_fr": "Riyadh, Nouakchott — centre approximatif (démo)",
+      "location_ar": "Riyadh, Nouakchott — مركز المنطقة التقريبي",
+      "location_fr": "Riyadh, Nouakchott — centre approximatif du secteur"
+    },
+    "1bf3e567-a6a8-5d1a-be23-7a58e1c38719": {
+      "topic": "other",
+      "title_ar": "تلف بسيط في تجهيزات الحي",
+      "title_fr": "Petit équipement de quartier abîmé",
+      "seed_location_ar": "Rosso, Rosso — موقع غير محدد (عرض)",
+      "seed_location_fr": "Rosso, Rosso — emplacement non précisé (démo)",
+      "location_ar": "Rosso, Rosso — الموقع غير محدد",
+      "location_fr": "Rosso, Rosso — emplacement non précisé"
+    },
+    "0090125d-fef7-5835-8bb1-3b4614041caa": {
+      "topic": "roads",
+      "title_ar": "هبوط واضح في سطح الطريق",
+      "title_fr": "Affaissement visible de la chaussée",
+      "seed_location_ar": "El Mina, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "El Mina, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "El Mina, Nouakchott — الموقع غير محدد",
+      "location_fr": "El Mina, Nouakchott — emplacement non précisé"
+    },
+    "95744ad1-1f69-5c27-bea2-48e408bf6690": {
+      "topic": "waste",
+      "title_ar": "مخلفات مبعثرة بجانب الطريق",
+      "title_fr": "Déchets éparpillés le long de la voie",
+      "seed_location_ar": "Teyarett, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "Teyarett, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "Teyarett, Nouakchott — الموقع غير محدد",
+      "location_fr": "Teyarett, Nouakchott — emplacement non précisé"
+    },
+    "37db4642-0405-5429-ac5c-7fc28da77442": {
+      "topic": "leaks",
+      "title_ar": "تسرب مياه بجوار المساكن",
+      "title_fr": "Fuite proche des habitations",
+      "seed_location_ar": "Ksar, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "Ksar, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "Ksar, Nouakchott — الموقع غير محدد",
+      "location_fr": "Ksar, Nouakchott — emplacement non précisé"
+    },
+    "37e0fb5a-0fd9-56a6-a58b-3368bb039dbe": {
+      "topic": "supply",
+      "title_ar": "تذبذب خدمة المياه في المنطقة",
+      "title_fr": "Approvisionnement en eau irrégulier",
+      "seed_location_ar": "Dar Naim, Nouakchott — مركز الحي التقريبي (عرض)",
+      "seed_location_fr": "Dar Naim, Nouakchott — centre approximatif (démo)",
+      "location_ar": "Dar Naim, Nouakchott — مركز المنطقة التقريبي",
+      "location_fr": "Dar Naim, Nouakchott — centre approximatif du secteur"
+    },
+    "dac6f114-4a4b-5816-9cc5-a205df7a44f3": {
+      "topic": "lighting",
+      "title_ar": "تعطل عدة مصابيح في الحي",
+      "title_fr": "Plusieurs luminaires en panne",
+      "seed_location_ar": "Kaédi, Kaédi — موقع غير محدد (عرض)",
+      "seed_location_fr": "Kaédi, Kaédi — emplacement non précisé (démo)",
+      "location_ar": "Kaédi, Kaédi — الموقع غير محدد",
+      "location_fr": "Kaédi, Kaédi — emplacement non précisé"
+    },
+    "98ad27ed-3410-5c66-8d5c-15903b7ba225": {
+      "topic": "drainage",
+      "title_ar": "صعوبة مرور المشاة بعد هطول المطر",
+      "title_fr": "Passage difficile après les précipitations",
+      "seed_location_ar": "Arafat, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "Arafat, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "Arafat, Nouakchott — الموقع غير محدد",
+      "location_fr": "Arafat, Nouakchott — emplacement non précisé"
+    },
+    "1314c730-a96d-537e-98c0-458c406a0319": {
+      "topic": "sidewalks",
+      "title_ar": "ممر مشاة يحتاج إلى إصلاح",
+      "title_fr": "Cheminement piéton à réparer",
+      "seed_location_ar": "Nouadhibou, Nouadhibou — موقع غير محدد (عرض)",
+      "seed_location_fr": "Nouadhibou, Nouadhibou — emplacement non précisé (démo)",
+      "location_ar": "Nouadhibou, Nouadhibou — الموقع غير محدد",
+      "location_fr": "Nouadhibou, Nouadhibou — emplacement non précisé"
+    },
+    "cb4536cf-4a2d-5f2f-a673-1bcdda74c2d4": {
+      "topic": "infrastructure",
+      "title_ar": "تلف في محيط منشأة عامة",
+      "title_fr": "Dégradation près d’un bâtiment public",
+      "seed_location_ar": "Sebkha, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "Sebkha, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "Sebkha, Nouakchott — الموقع غير محدد",
+      "location_fr": "Sebkha, Nouakchott — emplacement non précisé"
+    },
+    "754cf0f3-8582-5e33-bd63-cb774009d1c8": {
+      "topic": "other",
+      "title_ar": "مشكلة خدمية قرب الطريق",
+      "title_fr": "Problème de service près de la route",
+      "seed_location_ar": "Toujounine, Nouakchott — مركز الحي التقريبي (عرض)",
+      "seed_location_fr": "Toujounine, Nouakchott — centre approximatif (démo)",
+      "location_ar": "Toujounine, Nouakchott — مركز المنطقة التقريبي",
+      "location_fr": "Toujounine, Nouakchott — centre approximatif du secteur"
+    },
+    "7dcd6fff-6617-5127-b18b-3a2a648f3497": {
+      "topic": "roads",
+      "title_ar": "حفرة كبيرة في الطريق الرئيسي",
+      "title_fr": "Un nid-de-poule sur la voie principale",
+      "seed_location_ar": "Tevragh Zeina, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "Tevragh Zeina, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "Tevragh Zeina, Nouakchott — الموقع غير محدد",
+      "location_fr": "Tevragh Zeina, Nouakchott — emplacement non précisé"
+    },
+    "6bae19cb-bb2e-5288-886b-fcacc0a4c7b1": {
+      "topic": "waste",
+      "title_ar": "تراكم النفايات قرب المنازل",
+      "title_fr": "Accumulation de déchets près des habitations",
+      "seed_location_ar": "Riyadh, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "Riyadh, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "Riyadh, Nouakchott — الموقع غير محدد",
+      "location_fr": "Riyadh, Nouakchott — emplacement non précisé"
+    },
+    "948d22c7-9b95-57c3-a4ef-15d3446813d8": {
+      "topic": "leaks",
+      "title_ar": "تسرب مياه مستمر في الشارع",
+      "title_fr": "Fuite d’eau sur la voie publique",
+      "seed_location_ar": "Rosso, Rosso — موقع غير محدد (عرض)",
+      "seed_location_fr": "Rosso, Rosso — emplacement non précisé (démo)",
+      "location_ar": "Rosso, Rosso — الموقع غير محدد",
+      "location_fr": "Rosso, Rosso — emplacement non précisé"
+    },
+    "854ceece-8f82-5be7-b62e-321f32e78b08": {
+      "topic": "supply",
+      "title_ar": "انقطاع المياه عن منازل الحي",
+      "title_fr": "Coupure d’eau dans plusieurs foyers",
+      "seed_location_ar": "El Mina, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "El Mina, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "El Mina, Nouakchott — الموقع غير محدد",
+      "location_fr": "El Mina, Nouakchott — emplacement non précisé"
+    },
+    "b135a0ef-54cb-5d99-964e-56abd8f39255": {
+      "topic": "lighting",
+      "title_ar": "انقطاع الإنارة العمومية ليلاً",
+      "title_fr": "Éclairage public absent la nuit",
+      "seed_location_ar": "Teyarett, Nouakchott — مركز الحي التقريبي (عرض)",
+      "seed_location_fr": "Teyarett, Nouakchott — centre approximatif (démo)",
+      "location_ar": "Teyarett, Nouakchott — مركز المنطقة التقريبي",
+      "location_fr": "Teyarett, Nouakchott — centre approximatif du secteur"
+    },
+    "7ade6a24-4d97-5212-96cd-936028d2521b": {
+      "topic": "drainage",
+      "title_ar": "انسداد مجرى تصريف مياه الأمطار",
+      "title_fr": "Caniveau obstrué après la pluie",
+      "seed_location_ar": "Ksar, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "Ksar, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "Ksar, Nouakchott — الموقع غير محدد",
+      "location_fr": "Ksar, Nouakchott — emplacement non précisé"
+    },
+    "b7e9746b-9d06-5318-903c-c00f91c1fd36": {
+      "topic": "sidewalks",
+      "title_ar": "رصيف متضرر يصعب عبوره",
+      "title_fr": "Trottoir dégradé et difficile à emprunter",
+      "seed_location_ar": "Dar Naim, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "Dar Naim, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "Dar Naim, Nouakchott — الموقع غير محدد",
+      "location_fr": "Dar Naim, Nouakchott — emplacement non précisé"
+    },
+    "e6d619df-ad81-52a4-9f97-149727ad3a48": {
+      "topic": "infrastructure",
+      "title_ar": "تدهور مرفق عام في المنطقة",
+      "title_fr": "Équipement public en mauvais état",
+      "seed_location_ar": "Kaédi, Kaédi — موقع غير محدد (عرض)",
+      "seed_location_fr": "Kaédi, Kaédi — emplacement non précisé (démo)",
+      "location_ar": "Kaédi, Kaédi — الموقع غير محدد",
+      "location_fr": "Kaédi, Kaédi — emplacement non précisé"
+    },
+    "1be68ef5-cda0-55c4-84fc-00121615bd3f": {
+      "topic": "other",
+      "title_ar": "حاجة المنطقة إلى تحسين النظافة",
+      "title_fr": "Propreté du quartier à améliorer",
+      "seed_location_ar": "Arafat, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "Arafat, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "Arafat, Nouakchott — الموقع غير محدد",
+      "location_fr": "Arafat, Nouakchott — emplacement non précisé"
+    },
+    "56f8e5be-5dae-52fe-a50d-884d77a3523e": {
+      "topic": "roads",
+      "title_ar": "تآكل طبقة الإسفلت بالقرب من الحي",
+      "title_fr": "Revêtement de chaussée dégradé",
+      "seed_location_ar": "Nouadhibou, Nouadhibou — مركز الحي التقريبي (عرض)",
+      "seed_location_fr": "Nouadhibou, Nouadhibou — centre approximatif (démo)",
+      "location_ar": "Nouadhibou, Nouadhibou — مركز المنطقة التقريبي",
+      "location_fr": "Nouadhibou, Nouadhibou — centre approximatif du secteur"
+    },
+    "5d4dbb31-2bcb-5a92-9a04-919dc8bbd263": {
+      "topic": "waste",
+      "title_ar": "نقطة رمي عشوائي للنفايات",
+      "title_fr": "Dépôt sauvage dans le quartier",
+      "seed_location_ar": "Sebkha, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "Sebkha, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "Sebkha, Nouakchott — الموقع غير محدد",
+      "location_fr": "Sebkha, Nouakchott — emplacement non précisé"
+    },
+    "ba023471-4b13-50b1-a819-0dde74f43261": {
+      "topic": "leaks",
+      "title_ar": "أنبوب مياه متضرر قرب الطريق",
+      "title_fr": "Canalisation abîmée près de la route",
+      "seed_location_ar": "Toujounine, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "Toujounine, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "Toujounine, Nouakchott — الموقع غير محدد",
+      "location_fr": "Toujounine, Nouakchott — emplacement non précisé"
+    },
+    "a5590485-49bd-581b-b09d-c2410c3014a2": {
+      "topic": "supply",
+      "title_ar": "ضعف تدفق مياه الشرب",
+      "title_fr": "Faible pression du réseau d’eau",
+      "seed_location_ar": "Tevragh Zeina, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "Tevragh Zeina, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "Tevragh Zeina, Nouakchott — الموقع غير محدد",
+      "location_fr": "Tevragh Zeina, Nouakchott — emplacement non précisé"
+    },
+    "ac3c3689-765c-5a7c-a91e-99c6fef72b25": {
+      "topic": "lighting",
+      "title_ar": "عمود إنارة لا يعمل",
+      "title_fr": "Lampadaire hors service",
+      "seed_location_ar": "Riyadh, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "Riyadh, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "Riyadh, Nouakchott — الموقع غير محدد",
+      "location_fr": "Riyadh, Nouakchott — emplacement non précisé"
+    },
+    "f01db2fa-39d9-595f-a8c6-26a407a5e312": {
+      "topic": "drainage",
+      "title_ar": "تجمع مياه الأمطار في الشارع",
+      "title_fr": "Accumulation d’eau sur la chaussée",
+      "seed_location_ar": "Rosso, Rosso — مركز الحي التقريبي (عرض)",
+      "seed_location_fr": "Rosso, Rosso — centre approximatif (démo)",
+      "location_ar": "Rosso, Rosso — مركز المنطقة التقريبي",
+      "location_fr": "Rosso, Rosso — centre approximatif du secteur"
+    },
+    "32a77ae1-1fed-574e-a34e-45ec2ca4e5c4": {
+      "topic": "sidewalks",
+      "title_ar": "بلاطات مكسورة على ممر المشاة",
+      "title_fr": "Dalles cassées sur le passage piéton",
+      "seed_location_ar": "El Mina, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "El Mina, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "El Mina, Nouakchott — الموقع غير محدد",
+      "location_fr": "El Mina, Nouakchott — emplacement non précisé"
+    },
+    "b8b70612-ba12-59ee-9324-3d30e3dd6898": {
+      "topic": "infrastructure",
+      "title_ar": "جدار خارجي يحتاج إلى صيانة",
+      "title_fr": "Mur extérieur nécessitant un entretien",
+      "seed_location_ar": "Teyarett, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "Teyarett, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "Teyarett, Nouakchott — الموقع غير محدد",
+      "location_fr": "Teyarett, Nouakchott — emplacement non précisé"
+    },
+    "53c3845c-e95d-5341-a9d9-bc12fa46f941": {
+      "topic": "other",
+      "title_ar": "مخلفات تؤثر على استخدام الممر",
+      "title_fr": "Débris gênant le passage",
+      "seed_location_ar": "Ksar, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "Ksar, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "Ksar, Nouakchott — الموقع غير محدد",
+      "location_fr": "Ksar, Nouakchott — emplacement non précisé"
+    },
+    "d167f2fd-7507-5612-b4cf-55c028e81b3f": {
+      "topic": "roads",
+      "title_ar": "طريق متضرر يعيق المرور",
+      "title_fr": "Une route abîmée gêne la circulation",
+      "seed_location_ar": "Dar Naim, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "Dar Naim, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "Dar Naim, Nouakchott — الموقع غير محدد",
+      "location_fr": "Dar Naim, Nouakchott — emplacement non précisé"
+    },
+    "4c9255a2-e92f-5f8e-a11a-70a2b2f2d081": {
+      "topic": "waste",
+      "title_ar": "حاويات ممتلئة منذ عدة أيام",
+      "title_fr": "Conteneurs non vidés depuis plusieurs jours",
+      "seed_location_ar": "Kaédi, Kaédi — مركز الحي التقريبي (عرض)",
+      "seed_location_fr": "Kaédi, Kaédi — centre approximatif (démo)",
+      "location_ar": "Kaédi, Kaédi — مركز المنطقة التقريبي",
+      "location_fr": "Kaédi, Kaédi — centre approximatif du secteur"
+    },
+    "c7dd8184-808c-546f-a33f-1fd7df4bb08a": {
+      "topic": "leaks",
+      "title_ar": "تجمع مياه عند وصلة الشبكة",
+      "title_fr": "Eau stagnante autour d’une conduite",
+      "seed_location_ar": "Arafat, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "Arafat, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "Arafat, Nouakchott — الموقع غير محدد",
+      "location_fr": "Arafat, Nouakchott — emplacement non précisé"
+    },
+    "b866c228-4ab3-57ad-9b99-304737c6f1e0": {
+      "topic": "supply",
+      "title_ar": "تأخر عودة التزويد بالمياه",
+      "title_fr": "Retard dans le retour de l’eau",
+      "seed_location_ar": "Nouadhibou, Nouadhibou — موقع غير محدد (عرض)",
+      "seed_location_fr": "Nouadhibou, Nouadhibou — emplacement non précisé (démo)",
+      "location_ar": "Nouadhibou, Nouadhibou — الموقع غير محدد",
+      "location_fr": "Nouadhibou, Nouadhibou — emplacement non précisé"
+    },
+    "32bf6ded-ddeb-561d-9fbc-046faacb6d41": {
+      "topic": "lighting",
+      "title_ar": "شارع مظلم يحتاج إلى صيانة المصابيح",
+      "title_fr": "Rue sombre nécessitant un entretien",
+      "seed_location_ar": "Sebkha, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "Sebkha, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "Sebkha, Nouakchott — الموقع غير محدد",
+      "location_fr": "Sebkha, Nouakchott — emplacement non précisé"
+    },
+    "132cfd92-bfec-5550-8cc5-3460e6d741d6": {
+      "topic": "drainage",
+      "title_ar": "مصرف مياه يحتاج إلى تنظيف",
+      "title_fr": "Évacuation des eaux à nettoyer",
+      "seed_location_ar": "Toujounine, Nouakchott — موقع غير محدد (عرض)",
+      "seed_location_fr": "Toujounine, Nouakchott — emplacement non précisé (démo)",
+      "location_ar": "Toujounine, Nouakchott — الموقع غير محدد",
+      "location_fr": "Toujounine, Nouakchott — emplacement non précisé"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "balagh-mru-backend-tools",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run scripts/demo",
+    "demo:photos": "python3 scripts/demo/download_photos.py && python3 scripts/demo/curate_photos.py",
+    "demo:plan": "node scripts/demo/seed.mjs --plan",
+    "demo:seed": "node scripts/demo/seed.mjs --seed",
+    "demo:verify": "node scripts/demo/seed.mjs --verify",
+    "demo:cleanup": "node scripts/demo/seed.mjs --cleanup --confirm-demo-cleanup"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0"
+  },
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
+}
